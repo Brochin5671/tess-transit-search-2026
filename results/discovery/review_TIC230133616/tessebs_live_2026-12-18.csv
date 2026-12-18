@@ -1,0 +1,7 @@
+source_url,fetch_time_utc,query,objects_found
+https://tessebs.villanova.edu/search_results?tic__ra_min=251.789&tic__ra_max=252.746&tic__dec_min=69.44&tic__dec_max=69.773&ambiguous=1&single=1&pulsating=1&heartbeat=1&multis=1&incat_only=1,2026-12-18T12:30:28Z,box_in_catalogue,0
+https://tessebs.villanova.edu/search_results?tic__ra_min=251.789&tic__ra_max=252.746&tic__dec_min=69.44&tic__dec_max=69.773&ambiguous=1&single=1&pulsating=1&heartbeat=1&multis=1,2026-12-18T12:30:28Z,box_all,0
+https://tessebs.villanova.edu/search_results?tic=230133616,2026-12-18T12:30:28Z,tic_230133616,0
+https://tessebs.villanova.edu/search_results?tic=230131595,2026-12-18T12:30:28Z,tic_230131595,0
+https://tessebs.villanova.edu/search_results?tic=399860444,2026-12-18T12:30:28Z,control_tic_399860444,2
+https://tessebs.villanova.edu/search_results?tic__ra_min=286.7&tic__ra_max=286.92&tic__dec_min=49.24&tic__dec_max=49.4&ambiguous=1&single=1&pulsating=1&heartbeat=1&multis=1&incat_only=1,2026-12-18T12:30:28Z,control_box_tres2,2
