@@ -1,0 +1,15 @@
+[project]
+name = "vetter-triceratops"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "triceratops==1.1.0",
+]
+
+[tool.uv]
+python-preference = "only-managed"
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true

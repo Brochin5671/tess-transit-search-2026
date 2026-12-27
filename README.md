@@ -9,6 +9,8 @@ review found it to be likely an eclipsing binary with a low-mass star. The searc
 24 and 11 of 17 known planets, and 40.7% and 34.0% of injected transits outside its blind period
 windows.
 
+The second search, of 7,816 M dwarfs, is in `v2/`.
+
 Analysis with Claude via Claude Code.
 
 ## Contents

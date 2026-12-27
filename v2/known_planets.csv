@@ -1,0 +1,144 @@
+tic,toi,period_d,m_dwarf_host,snr_at_known_period,recovered,where_lost
+63211674,4472.01,8.60045,no,9.73,no,catalogue SNR below the threshold
+8348911,2266.01,2.32634,yes,4.74,no,catalogue SNR below the threshold
+116483514,1411.01,1.45205,no,9.24,no,catalogue SNR below the threshold
+198108326,1844.01,3.21306,no,120.89,yes,
+407966340,554.01,7.04916,no,19.88,yes,
+137903329,4485.01,7.34057,no,7.00,no,catalogue SNR below the threshold
+7548817,2583.01,4.52074,no,75.70,yes,
+287156968,1230.01,25.05735,no,16.95,yes,
+138168780,1651.01,3.76499,no,134.37,yes,
+387690507,530.01,6.38757,yes,26.84,yes,
+407966340,554.02,3.04404,no,4.02,no,catalogue SNR below the threshold
+121731834,6003.01,5.85994,no,3.79,no,catalogue SNR below the threshold
+162689341,1838.01,2.17471,no,64.68,yes,
+23769326,3919.01,7.43326,no,11.64,no,not found by the search
+271749758,6970.01,11.71445,no,8.93,no,catalogue SNR below the threshold
+58542531,1683.01,3.05752,no,12.18,yes,
+38846515,106.01,2.84938,no,162.95,yes,
+317597583,1630.01,12.05574,no,13.17,no,"found, failed detection"
+207468071,1836.01,20.38078,no,40.29,yes,
+353893493,6310.01,3.35286,no,16.91,yes,
+150098860,220.01,10.69531,no,25.96,no,"found, rejected by vetting"
+257060897,4138.01,3.66003,no,78.80,no,"found, rejected by vetting"
+284475976,1628.01,2.14364,no,126.16,yes,
+75878355,2134.01,9.22921,no,53.17,yes,
+27635334,6967.01,4.73356,no,8.28,no,catalogue SNR below the threshold
+26584326,7904.01,4.95917,no,6.93,no,catalogue SNR below the threshold
+160077104,2287.01,11.81207,no,3.96,no,catalogue SNR below the threshold
+425997655,174.04,3.97668,no,3.14,no,catalogue SNR below the threshold
+327952677,295.01,3.39694,no,52.05,yes,
+169176556,7903.01,8.02501,no,20.35,no,"found, failed detection"
+425997655,174.05,7.90763,no,5.14,no,catalogue SNR below the threshold
+425997655,174.03,12.16230,no,7.09,no,catalogue SNR below the threshold
+271052158,7461.01,5.96055,no,3.78,no,catalogue SNR below the threshold
+27990610,4482.01,2.81650,no,20.05,no,"found, rejected by vetting"
+159781361,2019.01,15.34682,no,0.00,no,catalogue SNR below the threshold
+261867566,905.01,3.73957,no,143.81,yes,
+63189173,5093.01,2.29841,no,110.67,yes,
+458478250,1165.01,2.25528,no,473.87,yes,
+232976128,1249.01,13.07916,no,10.99,no,not found by the search
+288631580,1659.01,5.87755,no,2.86,no,catalogue SNR below the threshold
+271596225,797.01,1.80079,yes,6.70,no,catalogue SNR below the threshold
+268334473,1691.01,16.73690,no,23.87,no,not found by the search
+388076422,6034.01,2.57618,yes,70.69,yes,
+164786087,4440.01,4.08229,no,15.43,yes,
+198385543,1846.01,3.93067,yes,15.11,yes,
+219016883,5238.01,4.87219,no,16.49,yes,
+372264750,1355.01,2.17027,no,144.90,no,"found, rejected by vetting"
+158561566,1267.01,6.79010,no,6.84,no,catalogue SNR below the threshold
+271354351,4426.01,3.90513,no,14.94,yes,
+234523599,127.01,3.79552,yes,67.51,yes,
+354944123,4342.02,10.68861,yes,9.29,no,catalogue SNR below the threshold
+354944123,4342.01,5.53833,yes,6.06,no,catalogue SNR below the threshold
+307809773,4599.01,2.76949,yes,24.36,yes,
+238176110,116.01,2.79858,no,168.29,yes,
+280206394,677.01,11.23660,no,166.71,yes,
+237222864,1255.01,10.28889,no,19.78,yes,
+307809773,4599.02,5.70609,yes,17.32,yes,
+158170594,1240.01,1.72086,no,29.43,yes,
+460205581,837.01,8.32492,no,6.18,no,catalogue SNR below the threshold
+232971294,1281.01,6.39089,no,7.40,no,catalogue SNR below the threshold
+364186197,1408.01,4.42470,no,57.36,yes,
+364186197,1408.02,2.22221,no,1.53,no,catalogue SNR below the threshold
+366484980,4411.01,13.77484,no,7.52,no,catalogue SNR below the threshold
+141205978,3862.01,1.55746,no,28.23,yes,
+169765334,329.01,5.70429,no,16.07,yes,
+269341832,6098.01,2.72975,no,14.87,yes,
+169081296,7458.01,16.23852,no,8.66,no,catalogue SNR below the threshold
+271431851,6081.01,7.88642,no,6.42,no,catalogue SNR below the threshold
+375506058,1431.01,2.65023,no,221.93,no,"found, rejected by vetting"
+271424111,6073.01,3.26871,no,14.80,no,"found, failed detection"
+287591638,3585.01,3.54108,no,31.87,yes,
+382602147,2384.01,2.13570,yes,88.39,yes,
+267572272,4489.01,2.79748,no,52.82,yes,
+28230919,1144.01,4.88780,no,156.85,yes,
+236887394,1465.01,1.42002,no,242.29,yes,
+272366748,5824.01,3.85559,no,13.88,no,"found, rejected by vetting"
+231702397,122.01,5.07803,yes,11.41,yes,
+287080092,1751.01,37.46850,no,17.15,no,"found, failed detection"
+52204645,209.01,4.37943,no,9.54,no,catalogue SNR below the threshold
+467331291,4155.01,3.32076,no,12.57,yes,
+188768068,1462.01,2.17794,no,13.15,no,"found, rejected by vetting"
+27774415,4456.01,4.94280,no,37.90,yes,
+42883782,5788.02,6.33461,no,0.27,no,catalogue SNR below the threshold
+42883782,5788.01,16.21343,no,8.90,no,catalogue SNR below the threshold
+39903405,2020.01,5.63348,no,65.52,yes,
+410214986,200.01,8.13822,no,3.74,no,catalogue SNR below the threshold
+26017005,4535.01,4.09847,no,49.26,yes,
+122785299,4592.01,8.88495,no,7.95,no,catalogue SNR below the threshold
+139104940,6001.01,3.00390,no,5.20,no,catalogue SNR below the threshold
+159742538,2124.01,3.55393,no,108.10,yes,
+437011608,5082.01,4.24035,no,9.93,no,catalogue SNR below the threshold
+48217457,4454.01,3.12084,no,22.35,yes,
+159054620,5992.01,8.02768,no,4.57,no,catalogue SNR below the threshold
+394287035,2328.01,17.10196,no,65.04,yes,
+383390264,1098.01,10.18270,no,5.12,no,catalogue SNR below the threshold
+219015370,1294.01,3.91527,no,40.49,yes,
+163539739,1278.01,14.47511,yes,21.11,no,"found, rejected by vetting"
+273874849,5794.01,1.48571,no,30.86,yes,
+239277658,7165.01,3.25097,no,0.45,no,catalogue SNR below the threshold
+120317234,5999.01,6.88340,no,5.29,no,catalogue SNR below the threshold
+269269546,4488.01,4.45417,no,12.81,yes,
+401125028,2368.01,5.17501,no,72.46,yes,
+277634430,771.01,2.32601,yes,16.48,yes,
+237158650,7901.01,4.14701,no,5.01,no,catalogue SNR below the threshold
+157586003,1626.01,3.33262,no,70.11,yes,
+375059587,786.02,38.55384,no,51.72,no,"found, failed detection"
+6893917,5074.01,3.08018,no,140.82,yes,
+123233041,2177.01,3.52248,no,31.80,yes,
+268924036,4490.01,2.05234,no,12.19,no,"found, rejected by vetting"
+375059587,786.01,12.66940,no,15.15,yes,
+159098316,4475.01,3.57876,no,25.51,yes,
+417679385,7856.01,0.65353,no,7.35,no,catalogue SNR below the threshold
+343628284,1448.01,8.09708,yes,1.68,no,catalogue SNR below the threshold
+441739020,1670.02,10.98367,no,8.03,no,catalogue SNR below the threshold
+232982558,1439.01,27.64386,no,30.66,yes,
+56399553,4623.01,3.25883,no,145.23,yes,
+232967440,1173.01,7.06440,no,89.69,no,not found by the search
+320798691,2130.01,5.00526,no,88.33,yes,
+453211454,509.01,9.05882,no,20.89,yes,
+468574941,2046.01,1.49714,no,153.04,yes,
+267574918,1690.01,1.40794,no,31.43,yes,
+434226736,5095.01,3.48455,yes,16.21,yes,
+63283780,5994.02,2.45324,no,6.98,no,catalogue SNR below the threshold
+63283780,5994.01,7.97266,no,7.36,no,catalogue SNR below the threshold
+307210830,175.03,2.25311,yes,19.02,yes,
+237232044,1443.01,23.54075,no,11.62,no,"found, failed detection"
+427761355,1518.01,1.90261,no,209.07,no,not found by the search
+286201103,6008.01,0.85737,yes,5.09,no,catalogue SNR below the threshold
+307210830,175.02,7.45073,yes,20.05,no,not found by the search
+388104525,112.01,2.49980,no,208.59,yes,
+307210830,175.01,3.69068,yes,53.71,yes,
+436575927,6977.01,5.09580,no,3.78,no,catalogue SNR below the threshold
+391949880,128.01,4.94048,no,14.49,no,"found, failed detection"
+27318774,4471.01,3.24325,no,21.12,yes,
+445751830,3757.01,3.43920,no,57.86,yes,
+321857016,1420.01,6.95611,no,165.19,yes,
+467179528,1266.01,10.89484,yes,16.78,yes,
+417676622,1290.01,5.39874,no,13.39,yes,
+239816546,2570.01,2.98877,no,108.82,yes,
+6892385,5164.01,8.26696,no,11.71,yes,
+382626661,283.01,17.61747,no,12.85,yes,
+233087860,1184.01,5.74844,no,22.65,yes,
+271971130,715.01,19.28796,yes,11.72,yes,
